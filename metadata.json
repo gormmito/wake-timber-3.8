@@ -1,0 +1,8 @@
+{
+  "name": "wake timber 3.7",
+  "description": "Premium lumber, custom milling, and handcrafted furniture based in Wake County, NC. Specialized in 'true to size' custom cuts for contractors and woodworkers.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
